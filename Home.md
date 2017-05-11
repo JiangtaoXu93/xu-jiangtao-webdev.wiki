@@ -2,4 +2,4 @@ Hi, I am Jiangtao Xu, a graduate student at Northeastern, used to be an undergra
 
 This repository is for webdev class.
 
-Here is a the same project on Heroku: https://xu-jiangtao-webdev.herokuapp.com/
+Here is a the same project on Heroku: [Link](https://xu-jiangtao-webdev.herokuapp.com/)
