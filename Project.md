@@ -54,7 +54,9 @@ University Department Sellers.
 # Goals the User Could Accomplish 
 
 Individual Buyers: buy their wanted items, create their wishing list of their wanted items, chat with seller to ask further information of the item, comment the item they bought, attend selling activities, go through the buying order history.
+
 Individual Sellers: sell their items, go through the selling history order, chatting with buyers.
+
 University Department Sellers: post selling activities, go through the selling history order, hiring student employee.
  
 # Relations among Human Users
@@ -87,7 +89,7 @@ University Department Sellers could could create and manage Selling orders.
 # Relations among Domain Objects
 A Product Item can be associated with multiple Wishing Lists, Selling Activities, Selling Orders, and Buying Orders,
 
-A Product Item can only be in one Product Category.
+A Product Item can only be in one Product Category,
 
 A Product Category can include many Product Item,
 
